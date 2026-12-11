@@ -1,0 +1,1087 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-11T14:49:27",
+    "source_file": "sales_data_sample.csv",
+    "date_range": {
+      "start": "2003-01-06",
+      "end": "2005-05-31"
+    }
+  },
+  "executive_kpis": {
+    "total_sales_usd": 10032628.85,
+    "total_line_items": 2823,
+    "unique_orders": 307,
+    "unique_customers": 92,
+    "unique_products": 109,
+    "total_units_sold": 99067,
+    "average_order_value_usd": 32679.57,
+    "median_order_value_usd": 33692.97,
+    "average_line_item_sales_usd": 3553.89,
+    "average_lines_per_order": 9.2,
+    "average_units_per_order": 322.69,
+    "shipped_revenue_share_pct": 92.61,
+    "non_shipped_revenue_usd": 741127.77,
+    "top_10_customers_revenue_share_pct": 29.45,
+    "top_20_customers_revenue_share_pct": 43.61
+  },
+  "data_quality_summary": {
+    "exact_match_rows": 1519,
+    "exact_match_pct": 53.81,
+    "discrepancy_rows": 1304,
+    "discrepancy_pct": 46.19,
+    "priceeach_capped_at_100_rows": 1304,
+    "uncapped_max_abs_diff": 0.0,
+    "capped_diff_min": 0.26,
+    "capped_diff_mean": 1335.69,
+    "capped_diff_max": 7536.5,
+    "total_discrepancy_usd": 1741742.06,
+    "total_discrepancy_pct_of_sales": 17.36
+  },
+  "annual_performance": [
+    {
+      "YEAR_ID": 2003,
+      "total_sales": 3516979.54,
+      "unique_orders": 104,
+      "line_items": 1000,
+      "units_sold": 34612,
+      "months_covered": 12,
+      "aov": 33817.11,
+      "sales_share_pct": 35.06,
+      "yoy_sales_growth_pct": null
+    },
+    {
+      "YEAR_ID": 2004,
+      "total_sales": 4724162.6,
+      "unique_orders": 144,
+      "line_items": 1345,
+      "units_sold": 46824,
+      "months_covered": 12,
+      "aov": 32806.68,
+      "sales_share_pct": 47.09,
+      "yoy_sales_growth_pct": 34.32
+    },
+    {
+      "YEAR_ID": 2005,
+      "total_sales": 1791486.71,
+      "unique_orders": 59,
+      "line_items": 478,
+      "units_sold": 17631,
+      "months_covered": 5,
+      "aov": 30364.18,
+      "sales_share_pct": 17.86,
+      "yoy_sales_growth_pct": -62.08
+    }
+  ],
+  "ytd_jan_may_comparison": [
+    {
+      "YEAR_ID": 2003,
+      "ytd_sales": 839377.35,
+      "ytd_orders": 27,
+      "ytd_units": 8571,
+      "ytd_aov": 31088.05,
+      "ytd_yoy_growth_pct": null
+    },
+    {
+      "YEAR_ID": 2004,
+      "ytd_sales": 1313317.19,
+      "ytd_orders": 43,
+      "ytd_units": 12979,
+      "ytd_aov": 30542.26,
+      "ytd_yoy_growth_pct": 56.46
+    },
+    {
+      "YEAR_ID": 2005,
+      "ytd_sales": 1791486.71,
+      "ytd_orders": 59,
+      "ytd_units": 17631,
+      "ytd_aov": 30364.18,
+      "ytd_yoy_growth_pct": 36.41
+    }
+  ],
+  "quarterly_performance": [
+    {
+      "YEAR_ID": 2003,
+      "QTR_ID": 1,
+      "ORDER_QUARTER_LABEL": "2003-Q1",
+      "total_sales": 445094.69,
+      "unique_orders": 14
+    },
+    {
+      "YEAR_ID": 2003,
+      "QTR_ID": 2,
+      "ORDER_QUARTER_LABEL": "2003-Q2",
+      "total_sales": 562365.22,
+      "unique_orders": 19
+    },
+    {
+      "YEAR_ID": 2003,
+      "QTR_ID": 3,
+      "ORDER_QUARTER_LABEL": "2003-Q3",
+      "total_sales": 649514.54,
+      "unique_orders": 19
+    },
+    {
+      "YEAR_ID": 2003,
+      "QTR_ID": 4,
+      "ORDER_QUARTER_LABEL": "2003-Q4",
+      "total_sales": 1860005.09,
+      "unique_orders": 52
+    },
+    {
+      "YEAR_ID": 2004,
+      "QTR_ID": 1,
+      "ORDER_QUARTER_LABEL": "2004-Q1",
+      "total_sales": 833730.68,
+      "unique_orders": 25
+    },
+    {
+      "YEAR_ID": 2004,
+      "QTR_ID": 2,
+      "ORDER_QUARTER_LABEL": "2004-Q2",
+      "total_sales": 766260.73,
+      "unique_orders": 28
+    },
+    {
+      "YEAR_ID": 2004,
+      "QTR_ID": 3,
+      "ORDER_QUARTER_LABEL": "2004-Q3",
+      "total_sales": 1109396.27,
+      "unique_orders": 34
+    },
+    {
+      "YEAR_ID": 2004,
+      "QTR_ID": 4,
+      "ORDER_QUARTER_LABEL": "2004-Q4",
+      "total_sales": 2014774.92,
+      "unique_orders": 57
+    },
+    {
+      "YEAR_ID": 2005,
+      "QTR_ID": 1,
+      "ORDER_QUARTER_LABEL": "2005-Q1",
+      "total_sales": 1071992.36,
+      "unique_orders": 36
+    },
+    {
+      "YEAR_ID": 2005,
+      "QTR_ID": 2,
+      "ORDER_QUARTER_LABEL": "2005-Q2",
+      "total_sales": 719494.35,
+      "unique_orders": 23
+    }
+  ],
+  "monthly_time_series": [
+    {
+      "YEAR_ID": 2003,
+      "MONTH_ID": 1,
+      "ORDER_YEAR_MONTH": "2003-01",
+      "total_sales": 129753.6,
+      "unique_orders": 5,
+      "units_sold": 1357
+    },
+    {
+      "YEAR_ID": 2003,
+      "MONTH_ID": 2,
+      "ORDER_YEAR_MONTH": "2003-02",
+      "total_sales": 140836.19,
+      "unique_orders": 3,
+      "units_sold": 1449
+    },
+    {
+      "YEAR_ID": 2003,
+      "MONTH_ID": 3,
+      "ORDER_YEAR_MONTH": "2003-03",
+      "total_sales": 174504.9,
+      "unique_orders": 6,
+      "units_sold": 1755
+    },
+    {
+      "YEAR_ID": 2003,
+      "MONTH_ID": 4,
+      "ORDER_YEAR_MONTH": "2003-04",
+      "total_sales": 201609.55,
+      "unique_orders": 7,
+      "units_sold": 1993
+    },
+    {
+      "YEAR_ID": 2003,
+      "MONTH_ID": 5,
+      "ORDER_YEAR_MONTH": "2003-05",
+      "total_sales": 192673.11,
+      "unique_orders": 6,
+      "units_sold": 2017
+    },
+    {
+      "YEAR_ID": 2003,
+      "MONTH_ID": 6,
+      "ORDER_YEAR_MONTH": "2003-06",
+      "total_sales": 168082.56,
+      "unique_orders": 6,
+      "units_sold": 1649
+    },
+    {
+      "YEAR_ID": 2003,
+      "MONTH_ID": 7,
+      "ORDER_YEAR_MONTH": "2003-07",
+      "total_sales": 187731.88,
+      "unique_orders": 6,
+      "units_sold": 1725
+    },
+    {
+      "YEAR_ID": 2003,
+      "MONTH_ID": 8,
+      "ORDER_YEAR_MONTH": "2003-08",
+      "total_sales": 197809.3,
+      "unique_orders": 5,
+      "units_sold": 1974
+    },
+    {
+      "YEAR_ID": 2003,
+      "MONTH_ID": 9,
+      "ORDER_YEAR_MONTH": "2003-09",
+      "total_sales": 263973.36,
+      "unique_orders": 8,
+      "units_sold": 2510
+    },
+    {
+      "YEAR_ID": 2003,
+      "MONTH_ID": 10,
+      "ORDER_YEAR_MONTH": "2003-10",
+      "total_sales": 568290.97,
+      "unique_orders": 17,
+      "units_sold": 5515
+    },
+    {
+      "YEAR_ID": 2003,
+      "MONTH_ID": 11,
+      "ORDER_YEAR_MONTH": "2003-11",
+      "total_sales": 1029837.66,
+      "unique_orders": 28,
+      "units_sold": 10179
+    },
+    {
+      "YEAR_ID": 2003,
+      "MONTH_ID": 12,
+      "ORDER_YEAR_MONTH": "2003-12",
+      "total_sales": 261876.46,
+      "unique_orders": 7,
+      "units_sold": 2489
+    },
+    {
+      "YEAR_ID": 2004,
+      "MONTH_ID": 1,
+      "ORDER_YEAR_MONTH": "2004-01",
+      "total_sales": 316577.42,
+      "unique_orders": 8,
+      "units_sold": 3245
+    },
+    {
+      "YEAR_ID": 2004,
+      "MONTH_ID": 2,
+      "ORDER_YEAR_MONTH": "2004-02",
+      "total_sales": 311419.53,
+      "unique_orders": 10,
+      "units_sold": 3061
+    },
+    {
+      "YEAR_ID": 2004,
+      "MONTH_ID": 3,
+      "ORDER_YEAR_MONTH": "2004-03",
+      "total_sales": 205733.73,
+      "unique_orders": 7,
+      "units_sold": 1978
+    },
+    {
+      "YEAR_ID": 2004,
+      "MONTH_ID": 4,
+      "ORDER_YEAR_MONTH": "2004-04",
+      "total_sales": 206148.12,
+      "unique_orders": 10,
+      "units_sold": 2077
+    },
+    {
+      "YEAR_ID": 2004,
+      "MONTH_ID": 5,
+      "ORDER_YEAR_MONTH": "2004-05",
+      "total_sales": 273438.39,
+      "unique_orders": 8,
+      "units_sold": 2618
+    },
+    {
+      "YEAR_ID": 2004,
+      "MONTH_ID": 6,
+      "ORDER_YEAR_MONTH": "2004-06",
+      "total_sales": 286674.22,
+      "unique_orders": 10,
+      "units_sold": 2971
+    },
+    {
+      "YEAR_ID": 2004,
+      "MONTH_ID": 7,
+      "ORDER_YEAR_MONTH": "2004-07",
+      "total_sales": 327144.09,
+      "unique_orders": 10,
+      "units_sold": 3174
+    },
+    {
+      "YEAR_ID": 2004,
+      "MONTH_ID": 8,
+      "ORDER_YEAR_MONTH": "2004-08",
+      "total_sales": 461501.27,
+      "unique_orders": 12,
+      "units_sold": 4564
+    },
+    {
+      "YEAR_ID": 2004,
+      "MONTH_ID": 9,
+      "ORDER_YEAR_MONTH": "2004-09",
+      "total_sales": 320750.91,
+      "unique_orders": 12,
+      "units_sold": 3171
+    },
+    {
+      "YEAR_ID": 2004,
+      "MONTH_ID": 10,
+      "ORDER_YEAR_MONTH": "2004-10",
+      "total_sales": 552924.25,
+      "unique_orders": 13,
+      "units_sold": 5483
+    },
+    {
+      "YEAR_ID": 2004,
+      "MONTH_ID": 11,
+      "ORDER_YEAR_MONTH": "2004-11",
+      "total_sales": 1089048.01,
+      "unique_orders": 33,
+      "units_sold": 10678
+    },
+    {
+      "YEAR_ID": 2004,
+      "MONTH_ID": 12,
+      "ORDER_YEAR_MONTH": "2004-12",
+      "total_sales": 372802.66,
+      "unique_orders": 11,
+      "units_sold": 3804
+    },
+    {
+      "YEAR_ID": 2005,
+      "MONTH_ID": 1,
+      "ORDER_YEAR_MONTH": "2005-01",
+      "total_sales": 339543.42,
+      "unique_orders": 12,
+      "units_sold": 3395
+    },
+    {
+      "YEAR_ID": 2005,
+      "MONTH_ID": 2,
+      "ORDER_YEAR_MONTH": "2005-02",
+      "total_sales": 358186.18,
+      "unique_orders": 12,
+      "units_sold": 3393
+    },
+    {
+      "YEAR_ID": 2005,
+      "MONTH_ID": 3,
+      "ORDER_YEAR_MONTH": "2005-03",
+      "total_sales": 374262.76,
+      "unique_orders": 12,
+      "units_sold": 3852
+    },
+    {
+      "YEAR_ID": 2005,
+      "MONTH_ID": 4,
+      "ORDER_YEAR_MONTH": "2005-04",
+      "total_sales": 261633.29,
+      "unique_orders": 9,
+      "units_sold": 2634
+    },
+    {
+      "YEAR_ID": 2005,
+      "MONTH_ID": 5,
+      "ORDER_YEAR_MONTH": "2005-05",
+      "total_sales": 457861.06,
+      "unique_orders": 14,
+      "units_sold": 4357
+    }
+  ],
+  "monthly_seasonality": [
+    {
+      "MONTH_ID": 1,
+      "total_sales": 785874.44,
+      "avg_yearly_sales": 261958.15,
+      "unique_orders": 25,
+      "years_observed": 3
+    },
+    {
+      "MONTH_ID": 2,
+      "total_sales": 810441.9,
+      "avg_yearly_sales": 270147.3,
+      "unique_orders": 25,
+      "years_observed": 3
+    },
+    {
+      "MONTH_ID": 3,
+      "total_sales": 754501.39,
+      "avg_yearly_sales": 251500.46,
+      "unique_orders": 25,
+      "years_observed": 3
+    },
+    {
+      "MONTH_ID": 4,
+      "total_sales": 669390.96,
+      "avg_yearly_sales": 223130.32,
+      "unique_orders": 26,
+      "years_observed": 3
+    },
+    {
+      "MONTH_ID": 5,
+      "total_sales": 923972.56,
+      "avg_yearly_sales": 307990.85,
+      "unique_orders": 28,
+      "years_observed": 3
+    },
+    {
+      "MONTH_ID": 6,
+      "total_sales": 454756.78,
+      "avg_yearly_sales": 227378.39,
+      "unique_orders": 16,
+      "years_observed": 2
+    },
+    {
+      "MONTH_ID": 7,
+      "total_sales": 514875.97,
+      "avg_yearly_sales": 257437.98,
+      "unique_orders": 16,
+      "years_observed": 2
+    },
+    {
+      "MONTH_ID": 8,
+      "total_sales": 659310.57,
+      "avg_yearly_sales": 329655.29,
+      "unique_orders": 17,
+      "years_observed": 2
+    },
+    {
+      "MONTH_ID": 9,
+      "total_sales": 584724.27,
+      "avg_yearly_sales": 292362.14,
+      "unique_orders": 20,
+      "years_observed": 2
+    },
+    {
+      "MONTH_ID": 10,
+      "total_sales": 1121215.22,
+      "avg_yearly_sales": 560607.61,
+      "unique_orders": 30,
+      "years_observed": 2
+    },
+    {
+      "MONTH_ID": 11,
+      "total_sales": 2118885.67,
+      "avg_yearly_sales": 1059442.84,
+      "unique_orders": 61,
+      "years_observed": 2
+    },
+    {
+      "MONTH_ID": 12,
+      "total_sales": 634679.12,
+      "avg_yearly_sales": 317339.56,
+      "unique_orders": 18,
+      "years_observed": 2
+    }
+  ],
+  "product_line_performance": [
+    {
+      "PRODUCTLINE": "Classic Cars",
+      "total_sales": 3919615.66,
+      "line_items": 967,
+      "unique_orders": 199,
+      "units_sold": 33992,
+      "avg_line_sales": 4053.38,
+      "avg_effective_unit_price": 115.38,
+      "avg_msrp": 119.89,
+      "sales_share_pct": 39.07
+    },
+    {
+      "PRODUCTLINE": "Vintage Cars",
+      "total_sales": 1903150.84,
+      "line_items": 607,
+      "unique_orders": 175,
+      "units_sold": 21069,
+      "avg_line_sales": 3135.34,
+      "avg_effective_unit_price": 90.22,
+      "avg_msrp": 86.46,
+      "sales_share_pct": 18.97
+    },
+    {
+      "PRODUCTLINE": "Motorcycles",
+      "total_sales": 1166388.34,
+      "line_items": 331,
+      "unique_orders": 72,
+      "units_sold": 11663,
+      "avg_line_sales": 3523.83,
+      "avg_effective_unit_price": 100.15,
+      "avg_msrp": 97.07,
+      "sales_share_pct": 11.63
+    },
+    {
+      "PRODUCTLINE": "Trucks and Buses",
+      "total_sales": 1127789.84,
+      "line_items": 301,
+      "unique_orders": 73,
+      "units_sold": 10777,
+      "avg_line_sales": 3746.81,
+      "avg_effective_unit_price": 103.95,
+      "avg_msrp": 102.47,
+      "sales_share_pct": 11.24
+    },
+    {
+      "PRODUCTLINE": "Planes",
+      "total_sales": 975003.57,
+      "line_items": 306,
+      "unique_orders": 59,
+      "units_sold": 10727,
+      "avg_line_sales": 3186.29,
+      "avg_effective_unit_price": 90.34,
+      "avg_msrp": 88.77,
+      "sales_share_pct": 9.72
+    },
+    {
+      "PRODUCTLINE": "Ships",
+      "total_sales": 714437.13,
+      "line_items": 234,
+      "unique_orders": 65,
+      "units_sold": 8127,
+      "avg_line_sales": 3053.15,
+      "avg_effective_unit_price": 88.37,
+      "avg_msrp": 86.13,
+      "sales_share_pct": 7.12
+    },
+    {
+      "PRODUCTLINE": "Trains",
+      "total_sales": 226243.47,
+      "line_items": 77,
+      "unique_orders": 45,
+      "units_sold": 2712,
+      "avg_line_sales": 2938.23,
+      "avg_effective_unit_price": 84.11,
+      "avg_msrp": 72.99,
+      "sales_share_pct": 2.26
+    }
+  ],
+  "country_performance": [
+    {
+      "COUNTRY": "USA",
+      "total_sales": 3627982.83,
+      "unique_orders": 112,
+      "unique_customers": 35,
+      "line_items": 1004,
+      "units_sold": 35659,
+      "sales_share_pct": 36.16,
+      "aov": 32392.7
+    },
+    {
+      "COUNTRY": "Spain",
+      "total_sales": 1215686.92,
+      "unique_orders": 36,
+      "unique_customers": 5,
+      "line_items": 342,
+      "units_sold": 12429,
+      "sales_share_pct": 12.12,
+      "aov": 33769.08
+    },
+    {
+      "COUNTRY": "France",
+      "total_sales": 1110916.52,
+      "unique_orders": 37,
+      "unique_customers": 12,
+      "line_items": 314,
+      "units_sold": 11090,
+      "sales_share_pct": 11.07,
+      "aov": 30024.77
+    },
+    {
+      "COUNTRY": "Australia",
+      "total_sales": 630623.1,
+      "unique_orders": 19,
+      "unique_customers": 5,
+      "line_items": 185,
+      "units_sold": 6246,
+      "sales_share_pct": 6.29,
+      "aov": 33190.69
+    },
+    {
+      "COUNTRY": "UK",
+      "total_sales": 478880.46,
+      "unique_orders": 13,
+      "unique_customers": 5,
+      "line_items": 144,
+      "units_sold": 5013,
+      "sales_share_pct": 4.77,
+      "aov": 36836.96
+    },
+    {
+      "COUNTRY": "Italy",
+      "total_sales": 374674.31,
+      "unique_orders": 8,
+      "unique_customers": 3,
+      "line_items": 113,
+      "units_sold": 3773,
+      "sales_share_pct": 3.73,
+      "aov": 46834.29
+    },
+    {
+      "COUNTRY": "Finland",
+      "total_sales": 329581.91,
+      "unique_orders": 9,
+      "unique_customers": 3,
+      "line_items": 92,
+      "units_sold": 3192,
+      "sales_share_pct": 3.29,
+      "aov": 36620.21
+    },
+    {
+      "COUNTRY": "Norway",
+      "total_sales": 307463.7,
+      "unique_orders": 9,
+      "unique_customers": 3,
+      "line_items": 85,
+      "units_sold": 2842,
+      "sales_share_pct": 3.06,
+      "aov": 34162.63
+    },
+    {
+      "COUNTRY": "Singapore",
+      "total_sales": 288488.41,
+      "unique_orders": 9,
+      "unique_customers": 2,
+      "line_items": 79,
+      "units_sold": 2760,
+      "sales_share_pct": 2.88,
+      "aov": 32054.27
+    },
+    {
+      "COUNTRY": "Denmark",
+      "total_sales": 245637.15,
+      "unique_orders": 7,
+      "unique_customers": 2,
+      "line_items": 63,
+      "units_sold": 2197,
+      "sales_share_pct": 2.45,
+      "aov": 35091.02
+    },
+    {
+      "COUNTRY": "Canada",
+      "total_sales": 224078.56,
+      "unique_orders": 7,
+      "unique_customers": 3,
+      "line_items": 70,
+      "units_sold": 2293,
+      "sales_share_pct": 2.23,
+      "aov": 32011.22
+    },
+    {
+      "COUNTRY": "Germany",
+      "total_sales": 220472.09,
+      "unique_orders": 7,
+      "unique_customers": 3,
+      "line_items": 62,
+      "units_sold": 2148,
+      "sales_share_pct": 2.2,
+      "aov": 31496.01
+    },
+    {
+      "COUNTRY": "Sweden",
+      "total_sales": 210014.21,
+      "unique_orders": 7,
+      "unique_customers": 2,
+      "line_items": 57,
+      "units_sold": 2006,
+      "sales_share_pct": 2.09,
+      "aov": 30002.03
+    },
+    {
+      "COUNTRY": "Austria",
+      "total_sales": 202062.53,
+      "unique_orders": 7,
+      "unique_customers": 2,
+      "line_items": 55,
+      "units_sold": 1974,
+      "sales_share_pct": 2.01,
+      "aov": 28866.08
+    },
+    {
+      "COUNTRY": "Japan",
+      "total_sales": 188167.81,
+      "unique_orders": 6,
+      "unique_customers": 2,
+      "line_items": 52,
+      "units_sold": 1842,
+      "sales_share_pct": 1.88,
+      "aov": 31361.3
+    },
+    {
+      "COUNTRY": "Switzerland",
+      "total_sales": 117713.56,
+      "unique_orders": 2,
+      "unique_customers": 1,
+      "line_items": 31,
+      "units_sold": 1078,
+      "sales_share_pct": 1.17,
+      "aov": 58856.78
+    },
+    {
+      "COUNTRY": "Belgium",
+      "total_sales": 108412.62,
+      "unique_orders": 7,
+      "unique_customers": 2,
+      "line_items": 33,
+      "units_sold": 1074,
+      "sales_share_pct": 1.08,
+      "aov": 15487.52
+    },
+    {
+      "COUNTRY": "Philippines",
+      "total_sales": 94015.73,
+      "unique_orders": 3,
+      "unique_customers": 1,
+      "line_items": 26,
+      "units_sold": 961,
+      "sales_share_pct": 0.94,
+      "aov": 31338.58
+    },
+    {
+      "COUNTRY": "Ireland",
+      "total_sales": 57756.43,
+      "unique_orders": 2,
+      "unique_customers": 1,
+      "line_items": 16,
+      "units_sold": 490,
+      "sales_share_pct": 0.58,
+      "aov": 28878.22
+    }
+  ],
+  "territory_performance": [
+    {
+      "TERRITORY": "EMEA",
+      "total_sales": 4979272.41,
+      "unique_orders": 151,
+      "unique_customers": 44,
+      "countries_count": 13,
+      "line_items": 1407,
+      "units_sold": 49306,
+      "sales_share_pct": 49.63,
+      "order_share_pct": 49.19,
+      "aov": 32975.31
+    },
+    {
+      "TERRITORY": "North America",
+      "total_sales": 3852061.39,
+      "unique_orders": 119,
+      "unique_customers": 38,
+      "countries_count": 2,
+      "line_items": 1074,
+      "units_sold": 37952,
+      "sales_share_pct": 38.4,
+      "order_share_pct": 38.76,
+      "aov": 32370.26
+    },
+    {
+      "TERRITORY": "APAC",
+      "total_sales": 746121.83,
+      "unique_orders": 23,
+      "unique_customers": 6,
+      "countries_count": 2,
+      "line_items": 221,
+      "units_sold": 7482,
+      "sales_share_pct": 7.44,
+      "order_share_pct": 7.49,
+      "aov": 32440.08
+    },
+    {
+      "TERRITORY": "Japan",
+      "total_sales": 455173.22,
+      "unique_orders": 14,
+      "unique_customers": 4,
+      "countries_count": 3,
+      "line_items": 121,
+      "units_sold": 4327,
+      "sales_share_pct": 4.54,
+      "order_share_pct": 4.56,
+      "aov": 32512.37
+    }
+  ],
+  "deal_size_distribution": [
+    {
+      "DEALSIZE": "Small",
+      "total_sales": 2643077.35,
+      "line_items": 1282,
+      "units_sold": 39134,
+      "avg_line_sales": 2061.68,
+      "min_sales": 482.13,
+      "max_sales": 2999.97,
+      "sales_share_pct": 26.34,
+      "volume_share_pct": 45.41
+    },
+    {
+      "DEALSIZE": "Medium",
+      "total_sales": 6087432.24,
+      "line_items": 1384,
+      "units_sold": 52519,
+      "avg_line_sales": 4398.43,
+      "min_sales": 3002.4,
+      "max_sales": 6996.42,
+      "sales_share_pct": 60.68,
+      "volume_share_pct": 49.03
+    },
+    {
+      "DEALSIZE": "Large",
+      "total_sales": 1302119.26,
+      "line_items": 157,
+      "units_sold": 7414,
+      "avg_line_sales": 8293.75,
+      "min_sales": 7016.31,
+      "max_sales": 14082.8,
+      "sales_share_pct": 12.98,
+      "volume_share_pct": 5.56
+    }
+  ],
+  "order_status_breakdown": [
+    {
+      "STATUS": "Shipped",
+      "total_sales": 9291501.08,
+      "unique_orders": 286,
+      "line_items": 2617,
+      "units_sold": 91403,
+      "sales_share_pct": 92.61,
+      "order_share_pct": 93.16
+    },
+    {
+      "STATUS": "Cancelled",
+      "total_sales": 194487.48,
+      "unique_orders": 4,
+      "line_items": 60,
+      "units_sold": 2038,
+      "sales_share_pct": 1.94,
+      "order_share_pct": 1.3
+    },
+    {
+      "STATUS": "On Hold",
+      "total_sales": 178979.19,
+      "unique_orders": 4,
+      "line_items": 44,
+      "units_sold": 1879,
+      "sales_share_pct": 1.78,
+      "order_share_pct": 1.3
+    },
+    {
+      "STATUS": "Resolved",
+      "total_sales": 150718.28,
+      "unique_orders": 4,
+      "line_items": 47,
+      "units_sold": 1660,
+      "sales_share_pct": 1.5,
+      "order_share_pct": 1.3
+    },
+    {
+      "STATUS": "In Process",
+      "total_sales": 144729.96,
+      "unique_orders": 6,
+      "line_items": 41,
+      "units_sold": 1490,
+      "sales_share_pct": 1.44,
+      "order_share_pct": 1.95
+    },
+    {
+      "STATUS": "Disputed",
+      "total_sales": 72212.86,
+      "unique_orders": 3,
+      "line_items": 14,
+      "units_sold": 597,
+      "sales_share_pct": 0.72,
+      "order_share_pct": 0.98
+    }
+  ],
+  "top_15_customers": [
+    {
+      "CUSTOMERNAME": "Euro Shopping Channel",
+      "COUNTRY": "Spain",
+      "TERRITORY": "EMEA",
+      "total_sales": 912294.11,
+      "unique_orders": 26,
+      "line_items": 259,
+      "units_sold": 9327,
+      "sales_share_pct": 9.09,
+      "aov": 35088.24,
+      "cumulative_sales_pct": 9.09
+    },
+    {
+      "CUSTOMERNAME": "Mini Gifts Distributors Ltd.",
+      "COUNTRY": "USA",
+      "TERRITORY": "North America",
+      "total_sales": 654858.06,
+      "unique_orders": 17,
+      "line_items": 180,
+      "units_sold": 6366,
+      "sales_share_pct": 6.53,
+      "aov": 38521.06,
+      "cumulative_sales_pct": 15.62
+    },
+    {
+      "CUSTOMERNAME": "Australian Collectors, Co.",
+      "COUNTRY": "Australia",
+      "TERRITORY": "APAC",
+      "total_sales": 200995.41,
+      "unique_orders": 5,
+      "line_items": 55,
+      "units_sold": 1926,
+      "sales_share_pct": 2.0,
+      "aov": 40199.08,
+      "cumulative_sales_pct": 17.62
+    },
+    {
+      "CUSTOMERNAME": "Muscle Machine Inc",
+      "COUNTRY": "USA",
+      "TERRITORY": "North America",
+      "total_sales": 197736.94,
+      "unique_orders": 4,
+      "line_items": 48,
+      "units_sold": 1775,
+      "sales_share_pct": 1.97,
+      "aov": 49434.24,
+      "cumulative_sales_pct": 19.59
+    },
+    {
+      "CUSTOMERNAME": "La Rochelle Gifts",
+      "COUNTRY": "France",
+      "TERRITORY": "EMEA",
+      "total_sales": 180124.9,
+      "unique_orders": 4,
+      "line_items": 53,
+      "units_sold": 1832,
+      "sales_share_pct": 1.8,
+      "aov": 45031.22,
+      "cumulative_sales_pct": 21.39
+    },
+    {
+      "CUSTOMERNAME": "Dragon Souveniers, Ltd.",
+      "COUNTRY": "Singapore",
+      "TERRITORY": "Japan",
+      "total_sales": 172989.68,
+      "unique_orders": 5,
+      "line_items": 43,
+      "units_sold": 1524,
+      "sales_share_pct": 1.72,
+      "aov": 34597.94,
+      "cumulative_sales_pct": 23.11
+    },
+    {
+      "CUSTOMERNAME": "Land of Toys Inc.",
+      "COUNTRY": "USA",
+      "TERRITORY": "North America",
+      "total_sales": 164069.44,
+      "unique_orders": 4,
+      "line_items": 49,
+      "units_sold": 1631,
+      "sales_share_pct": 1.64,
+      "aov": 41017.36,
+      "cumulative_sales_pct": 24.75
+    },
+    {
+      "CUSTOMERNAME": "The Sharp Gifts Warehouse",
+      "COUNTRY": "USA",
+      "TERRITORY": "North America",
+      "total_sales": 160010.27,
+      "unique_orders": 4,
+      "line_items": 40,
+      "units_sold": 1656,
+      "sales_share_pct": 1.59,
+      "aov": 40002.57,
+      "cumulative_sales_pct": 26.34
+    },
+    {
+      "CUSTOMERNAME": "AV Stores, Co.",
+      "COUNTRY": "UK",
+      "TERRITORY": "EMEA",
+      "total_sales": 157807.81,
+      "unique_orders": 3,
+      "line_items": 51,
+      "units_sold": 1778,
+      "sales_share_pct": 1.57,
+      "aov": 52602.6,
+      "cumulative_sales_pct": 27.92
+    },
+    {
+      "CUSTOMERNAME": "Anna's Decorations, Ltd",
+      "COUNTRY": "Australia",
+      "TERRITORY": "APAC",
+      "total_sales": 153996.13,
+      "unique_orders": 4,
+      "line_items": 46,
+      "units_sold": 1469,
+      "sales_share_pct": 1.53,
+      "aov": 38499.03,
+      "cumulative_sales_pct": 29.45
+    },
+    {
+      "CUSTOMERNAME": "Souveniers And Things Co.",
+      "COUNTRY": "Australia",
+      "TERRITORY": "APAC",
+      "total_sales": 151570.98,
+      "unique_orders": 4,
+      "line_items": 46,
+      "units_sold": 1601,
+      "sales_share_pct": 1.51,
+      "aov": 37892.75,
+      "cumulative_sales_pct": 30.96
+    },
+    {
+      "CUSTOMERNAME": "Corporate Gift Ideas Co.",
+      "COUNTRY": "USA",
+      "TERRITORY": "North America",
+      "total_sales": 149882.5,
+      "unique_orders": 4,
+      "line_items": 41,
+      "units_sold": 1447,
+      "sales_share_pct": 1.49,
+      "aov": 37470.62,
+      "cumulative_sales_pct": 32.46
+    },
+    {
+      "CUSTOMERNAME": "Salzburg Collectables",
+      "COUNTRY": "Austria",
+      "TERRITORY": "EMEA",
+      "total_sales": 149798.63,
+      "unique_orders": 4,
+      "line_items": 40,
+      "units_sold": 1442,
+      "sales_share_pct": 1.49,
+      "aov": 37449.66,
+      "cumulative_sales_pct": 33.95
+    },
+    {
+      "CUSTOMERNAME": "Danish Wholesale Imports",
+      "COUNTRY": "Denmark",
+      "TERRITORY": "EMEA",
+      "total_sales": 145041.6,
+      "unique_orders": 5,
+      "line_items": 36,
+      "units_sold": 1315,
+      "sales_share_pct": 1.45,
+      "aov": 29008.32,
+      "cumulative_sales_pct": 35.4
+    },
+    {
+      "CUSTOMERNAME": "Saveley & Henriot, Co.",
+      "COUNTRY": "France",
+      "TERRITORY": "EMEA",
+      "total_sales": 142874.25,
+      "unique_orders": 3,
+      "line_items": 41,
+      "units_sold": 1428,
+      "sales_share_pct": 1.42,
+      "aov": 47624.75,
+      "cumulative_sales_pct": 36.82
+    }
+  ]
+}

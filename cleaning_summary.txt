@@ -1,0 +1,81 @@
+================================================================================
+DATA PREPARATION & QUALITY AUDIT SUMMARY (TASK 2)
+Project: Business Intelligence for Managerial Decision-Making
+Generated: 2026-12-11 14:49:27
+================================================================================
+
+1. DATASET OVERVIEW & ENCODING
+--------------------------------------------------------------------------------
+Source File            : sales_data_sample.csv (Encoding: Windows-1252)
+Cleaned Output File    : cleaned_sales_data.csv (Encoding: UTF-8)
+Raw Dimensions         : 2,823 rows x 25 columns
+Cleaned Dimensions     : 2,823 rows x 32 columns (+7 analytical/audit columns)
+Date Coverage          : 2003-01-06 to 2005-05-31
+  - 2003 Coverage      : 12 months (Jan–Dec) | 1,000 line items
+  - 2004 Coverage      : 12 months (Jan–Dec) | 1,345 line items
+  - 2005 Coverage      : 5 months (Jan–May, partial year) | 478 line items
+
+2. MISSING VALUE ANALYSIS & 'NA' TERRITORY PARSING TRAP
+--------------------------------------------------------------------------------
+CRITICAL FINDING: Under default CSV parsing, pandas interprets the literal string
+'NA' (North America) in TERRITORY as NaN (1,074 rows: 1,004 USA + 70 Canada).
+By reading with keep_default_na=False and na_values=[''], all 1,074 North America
+records were preserved and standardized to 'North America' so downstream BI tools
+(Power BI / Tableau / Excel / Python) never misclassify them as missing.
+
+True Missing Values Before Cleaning:
+  - ADDRESSLINE2 : 2,521 rows (89.30%) -> Filled with 'Not Provided'
+  - STATE        : 1,486 rows (52.64%) -> Filled with 'Not Applicable / Unknown'
+  - POSTALCODE   : 76 rows (2.69%)  -> Filled with 'Unknown'
+    (Missing POSTALCODE by country: {'USA': 76})
+  - TERRITORY    : 0 true missing values (1,074 raw 'NA' -> 'North America')
+Remaining Missing Values After Cleaning: 0
+
+3. DATA TYPES, FORMATTING & DATE CONSISTENCY
+--------------------------------------------------------------------------------
+  - ORDERDATE parsed from string ('M/D/YYYY H:MM') to datetime64 and exported as ISO 'YYYY-MM-DD'.
+  - Invalid / unparseable dates : 0
+  - All timestamps at 00:00     : True (time component safely omitted in export)
+  - Cross-check mismatches vs YEAR_ID / MONTH_ID / QTR_ID : 0 / 0 / 0 (100% consistent)
+  - Whitespace-trimmed text cells : 0
+  - Numeric <= 0 checks (QUANTITYORDERED, PRICEEACH, SALES, MSRP): {'QUANTITYORDERED': 0, 'PRICEEACH': 0, 'SALES': 0, 'MSRP': 0}
+
+4. DUPLICATE RECORD AUDIT
+--------------------------------------------------------------------------------
+  - Exact duplicate rows                         : 0
+  - Duplicate composite keys (ORDERNUMBER+LINE)  : 0
+  -> Result: No duplicate records detected; no rows dropped.
+
+5. REVENUE RECONCILIATION: QUANTITYORDERED * PRICEEACH vs. SALES
+--------------------------------------------------------------------------------
+  - Exact Match (|SALES - QTY*PRICE| < $0.01) : 1,519 rows (53.81%)
+  - Discrepancy (|SALES - QTY*PRICE| >= $0.01): 1,304 rows (46.19%)
+  - Rows where PRICEEACH == $100.00 (capped)  : 1,304 rows (46.19%)
+
+ROOT CAUSE IDENTIFIED:
+  In this dataset, the PRICEEACH column is artificially capped at $100.00.
+  - For all 1,519 rows where PRICEEACH < $100.00, QUANTITYORDERED * PRICEEACH
+    matches SALES exactly (max absolute rounding difference: $0.0000).
+  - For all 1,304 rows where PRICEEACH == $100.00, SALES strictly exceeds
+    QUANTITYORDERED * PRICEEACH (diff range: $0.26 to $7,536.50,
+    mean diff: $1,335.69).
+  - Total understatement if using QTY * PRICEEACH: $1,741,742.06
+    (17.36% of total revenue).
+
+DECISION TAKEN:
+  - Preserved original SALES column as the authoritative revenue metric.
+  - Added derived audit columns to cleaned_sales_data.csv:
+    * CALCULATED_SALES      = QUANTITYORDERED * PRICEEACH
+    * SALES_DIFF            = SALES - CALCULATED_SALES
+    * EFFECTIVE_UNIT_PRICE  = SALES / QUANTITYORDERED (true uncapped unit price)
+    * IS_PRICEEACH_CAPPED   = True if PRICEEACH >= 100.0 else False
+    * ORDER_YEAR_MONTH, ORDER_MONTH_NAME, ORDER_QUARTER_LABEL (BI time intelligence)
+
+6. ADDITIONAL GEOGRAPHIC DATA QUALITY OBSERVATION
+--------------------------------------------------------------------------------
+  - Countries mapped to multiple territories : {'Singapore': ['Japan', 'APAC']}
+  - Countries grouped under 'Japan' territory: {'Japan': 52, 'Singapore': 43, 'Philippines': 26}
+  -> Note: Original regional assignments (APAC vs. Japan) were retained to avoid
+     altering organizational sales territory definitions without stakeholder sign-off,
+     and are flagged here for managerial review.
+================================================================================
